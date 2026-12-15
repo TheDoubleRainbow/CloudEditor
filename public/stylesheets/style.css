@@ -1,16 +1,17 @@
-body {
-  padding: 20px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif; }
+/* Error: Expected tabs, was spaces.
+ *    ,
+ * 11 |     position: absolute
+ *    | ^^^^
+ *    '
+ *   public\stylesheets\style.sass 11:1  root stylesheet */
 
-a {
-  color: #00B7FF; }
-
-#editor {
-  width: 600px;
-  height: 600px; }
-
-.cursor {
-  position: absolute;
-  border-left: 2px solid gold; }
-
-/*# sourceMappingURL=style.css.map */
+body::before {
+  font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
+      "Droid Sans Mono", monospace, monospace;
+  white-space: pre;
+  display: block;
+  padding: 1em;
+  margin-bottom: 1em;
+  border-bottom: 2px solid black;
+  content: "Error: Expected tabs, was spaces.\a    \2577 \a 11 \2502      position: absolute\a    \2502  ^^^^\a    \2575 \a   public\\stylesheets\\style.sass 11:1  root stylesheet";
+}
